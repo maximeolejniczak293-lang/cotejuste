@@ -13,7 +13,7 @@ Combiné du jour;2026-11-27T20:00:00Z;mix;Nottingham Forest – Chelsea + Levant
 Grosse cote;2026-11-20T20:00:00Z;es1;Athletic Bilbao – Espanyol;2;0,1714;6,717;moyenne;;;0-1;gagné;5,717
 Grosse cote;2026-11-21T20:00:00Z;es1;Real Madrid – Celta Vigo;N;0,1564;7,689;moyenne;7,968;-0,035;2-1;perdu;-1
 Grosse cote;2026-11-22T14:00:00Z;en1;Hull – Brighton;1;0,1853;6,349;moyenne;6,535;-0,0285;2-0;gagné;5,349
-Grosse cote;2026-11-28T20:00:00Z;es1;Real Madrid – Alavés;2;0,0725;17,585;moyenne;;;;;
+Grosse cote;2026-11-28T20:00:00Z;es1;Real Madrid – Alavés;2;0,0725;17,585;moyenne;15,364;0,1446;;;
 Toutes les valeurs, modèle seul;2026-11-20T19:45:00Z;fr1;Troyes – Le Havre;2;0,3377;3,266;moyenne;3,204;0,0194;3-1;perdu;-1
 Toutes les valeurs, modèle seul;2026-11-20T19:45:00Z;fr1;Troyes – Le Havre;N;0,3205;3,448;moyenne;3,397;0,015;3-1;perdu;-1
 Toutes les valeurs, modèle seul;2026-11-20T19:45:00Z;fr1;Troyes – Le Havre;−2,5 buts;0,6695;1,929;moyenne;1,906;0,0121;3-1;perdu;-1
@@ -73,17 +73,17 @@ Toutes les valeurs, modèle seul;2026-11-28T15:15:00Z;es1;Málaga – Athletic B
 Toutes les valeurs, modèle seul;2026-11-28T17:30:00Z;es1;Elche – Atlético Madrid;1;0,2536;6,201;moyenne;6,372;-0,0268;;;
 Toutes les valeurs, modèle seul;2026-11-28T17:30:00Z;es1;Elche – Atlético Madrid;N;0,2521;4,668;moyenne;4,512;0,0346;;;
 Toutes les valeurs, modèle seul;2026-11-28T17:30:00Z;es1;Elche – Atlético Madrid;−2,5 buts;0,4618;2,424;moyenne;2,194;0,1048;;;
-Toutes les valeurs, modèle seul;2026-11-28T19:45:00Z;fr1;Le Mans – Lille;+2,5 buts;0,5157;2,089;moyenne;;;;;
-Toutes les valeurs, modèle seul;2026-11-28T19:45:00Z;fr1;Le Mans – Lille;1;0,3489;3,682;moyenne;;;;;
-Toutes les valeurs, modèle seul;2026-11-28T19:45:00Z;fr1;Nice – Troyes;2;0,2973;4,85;moyenne;;;;;
-Toutes les valeurs, modèle seul;2026-11-28T19:45:00Z;fr1;Nice – Troyes;N;0,2695;4,009;moyenne;;;;;
-Toutes les valeurs, modèle seul;2026-11-28T19:45:00Z;fr1;Nice – Troyes;−2,5 buts;0,5133;2,213;moyenne;;;;;
-Toutes les valeurs, modèle seul;2026-11-28T19:45:00Z;fr1;PSG – Lorient;2;0,1278;12,234;moyenne;;;;;
-Toutes les valeurs, modèle seul;2026-11-28T19:45:00Z;fr1;PSG – Lorient;N;0,2017;6,738;moyenne;;;;;
-Toutes les valeurs, modèle seul;2026-11-28T19:45:00Z;fr1;PSG – Lorient;−2,5 buts;0,4445;2,726;moyenne;;;;;
-Toutes les valeurs, modèle seul;2026-11-28T20:00:00Z;es1;Real Madrid – Alavés;2;0,0911;17,585;moyenne;;;;;
-Toutes les valeurs, modèle seul;2026-11-28T20:00:00Z;es1;Real Madrid – Alavés;N;0,1573;9,042;moyenne;;;;;
-Toutes les valeurs, modèle seul;2026-11-28T20:00:00Z;es1;Real Madrid – Alavés;−2,5 buts;0,3413;3,306;moyenne;;;;;
+Toutes les valeurs, modèle seul;2026-11-28T19:45:00Z;fr1;Le Mans – Lille;+2,5 buts;0,5157;2,089;moyenne;1,969;0,0609;;;
+Toutes les valeurs, modèle seul;2026-11-28T19:45:00Z;fr1;Le Mans – Lille;1;0,3489;3,682;moyenne;3,867;-0,0478;;;
+Toutes les valeurs, modèle seul;2026-11-28T19:45:00Z;fr1;Nice – Troyes;2;0,2973;4,85;moyenne;4,558;0,0641;;;
+Toutes les valeurs, modèle seul;2026-11-28T19:45:00Z;fr1;Nice – Troyes;N;0,2695;4,009;moyenne;3,83;0,0467;;;
+Toutes les valeurs, modèle seul;2026-11-28T19:45:00Z;fr1;Nice – Troyes;−2,5 buts;0,5133;2,213;moyenne;2,065;0,0717;;;
+Toutes les valeurs, modèle seul;2026-11-28T19:45:00Z;fr1;PSG – Lorient;2;0,1278;12,234;moyenne;13,45;-0,0904;;;
+Toutes les valeurs, modèle seul;2026-11-28T19:45:00Z;fr1;PSG – Lorient;N;0,2017;6,738;moyenne;6,916;-0,0257;;;
+Toutes les valeurs, modèle seul;2026-11-28T19:45:00Z;fr1;PSG – Lorient;−2,5 buts;0,4445;2,726;moyenne;2,609;0,0448;;;
+Toutes les valeurs, modèle seul;2026-11-28T20:00:00Z;es1;Real Madrid – Alavés;2;0,0911;17,585;moyenne;15,364;0,1446;;;
+Toutes les valeurs, modèle seul;2026-11-28T20:00:00Z;es1;Real Madrid – Alavés;N;0,1573;9,042;moyenne;8,799;0,0276;;;
+Toutes les valeurs, modèle seul;2026-11-28T20:00:00Z;es1;Real Madrid – Alavés;−2,5 buts;0,3413;3,306;moyenne;3,383;-0,0228;;;
 Toutes les valeurs, modèle seul;2026-11-29T12:00:00Z;en1;Everton – Liverpool;1;0,2679;4,426;moyenne;;;;;
 Toutes les valeurs, modèle seul;2026-11-29T14:00:00Z;fr1;Auxerre – Marseille;1;0,3492;3,566;moyenne;;;;;
 Toutes les valeurs, modèle seul;2026-11-29T14:00:00Z;it1;Sassuolo – Naples;−2,5 buts;0,4461;2,4;moyenne;;;;;
@@ -114,12 +114,12 @@ Toutes les valeurs, proba finale;2026-11-28T13:00:00Z;es1;Betis – Rayo Valleca
 Toutes les valeurs, proba finale;2026-11-28T14:00:00Z;it1;Frosinone – Parme;2;0,2005;5,562;moyenne;6,424;-0,1342;;;
 Toutes les valeurs, proba finale;2026-11-28T17:30:00Z;es1;Elche – Atlético Madrid;1;0,203;6,201;moyenne;6,372;-0,0268;;;
 Toutes les valeurs, proba finale;2026-11-28T17:30:00Z;es1;Elche – Atlético Madrid;N;0,2272;4,668;moyenne;4,512;0,0346;;;
-Toutes les valeurs, proba finale;2026-11-28T19:45:00Z;fr1;Le Mans – Lille;1;0,303;3,682;moyenne;;;;;
-Toutes les valeurs, proba finale;2026-11-28T19:45:00Z;fr1;Nice – Troyes;2;0,2462;4,85;moyenne;;;;;
-Toutes les valeurs, proba finale;2026-11-28T19:45:00Z;fr1;PSG – Lorient;2;0,1026;12,234;moyenne;;;;;
-Toutes les valeurs, proba finale;2026-11-28T19:45:00Z;fr1;PSG – Lorient;N;0,1711;6,738;moyenne;;;;;
-Toutes les valeurs, proba finale;2026-11-28T19:45:00Z;fr1;PSG – Lorient;−2,5 buts;0,3949;2,726;moyenne;;;;;
-Toutes les valeurs, proba finale;2026-11-28T20:00:00Z;es1;Real Madrid – Alavés;2;0,0725;17,585;moyenne;;;;;
-Toutes les valeurs, proba finale;2026-11-28T20:00:00Z;es1;Real Madrid – Alavés;N;0,1311;9,042;moyenne;;;;;
+Toutes les valeurs, proba finale;2026-11-28T19:45:00Z;fr1;Le Mans – Lille;1;0,303;3,682;moyenne;3,867;-0,0478;;;
+Toutes les valeurs, proba finale;2026-11-28T19:45:00Z;fr1;Nice – Troyes;2;0,2462;4,85;moyenne;4,558;0,0641;;;
+Toutes les valeurs, proba finale;2026-11-28T19:45:00Z;fr1;PSG – Lorient;2;0,1026;12,234;moyenne;13,45;-0,0904;;;
+Toutes les valeurs, proba finale;2026-11-28T19:45:00Z;fr1;PSG – Lorient;N;0,1711;6,738;moyenne;6,916;-0,0257;;;
+Toutes les valeurs, proba finale;2026-11-28T19:45:00Z;fr1;PSG – Lorient;−2,5 buts;0,3949;2,726;moyenne;2,609;0,0448;;;
+Toutes les valeurs, proba finale;2026-11-28T20:00:00Z;es1;Real Madrid – Alavés;2;0,0725;17,585;moyenne;15,364;0,1446;;;
+Toutes les valeurs, proba finale;2026-11-28T20:00:00Z;es1;Real Madrid – Alavés;N;0,1311;9,042;moyenne;8,799;0,0276;;;
 Toutes les valeurs, proba finale;2026-11-29T12:00:00Z;en1;Everton – Liverpool;1;0,2413;4,426;moyenne;;;;;
 Toutes les valeurs, proba finale;2026-11-29T14:00:00Z;fr1;Auxerre – Marseille;1;0,3068;3,566;moyenne;;;;;
