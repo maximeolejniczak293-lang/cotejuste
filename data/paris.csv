@@ -87,12 +87,12 @@ Toutes les valeurs, modèle seul;2026-11-28T20:00:00Z;es1;Real Madrid – Alavé
 Toutes les valeurs, modèle seul;2026-11-28T20:00:00Z;es1;Real Madrid – Alavés;N;0,1573;9,042;moyenne;8,799;0,0276;1-2;perdu;-1
 Toutes les valeurs, modèle seul;2026-11-28T20:00:00Z;es1;Real Madrid – Alavés;−2,5 buts;0,3413;3,306;moyenne;3,383;-0,0228;1-2;perdu;-1
 Toutes les valeurs, modèle seul;2026-11-29T12:00:00Z;en1;Everton – Liverpool;1;0,2679;4,426;moyenne;4,496;-0,0156;;;
-Toutes les valeurs, modèle seul;2026-11-29T14:00:00Z;fr1;Auxerre – Marseille;1;0,3492;3,566;moyenne;;;;;
-Toutes les valeurs, modèle seul;2026-11-29T14:00:00Z;it1;Sassuolo – Naples;−2,5 buts;0,4461;2,4;moyenne;;;;;
-Toutes les valeurs, modèle seul;2026-11-29T14:05:00Z;en1;Brighton – Newcastle;2;0,2111;5,321;moyenne;;;;;
-Toutes les valeurs, modèle seul;2026-11-29T14:05:00Z;en1;Crystal Palace – Hull;2;0,2841;3,829;moyenne;;;;;
-Toutes les valeurs, modèle seul;2026-11-29T14:05:00Z;en1;Sunderland – Tottenham;1;0,3761;4,003;moyenne;;;;;
-Toutes les valeurs, modèle seul;2026-11-29T14:05:00Z;en1;Sunderland – Tottenham;−2,5 buts;0,5761;1,84;moyenne;;;;;
+Toutes les valeurs, modèle seul;2026-11-29T14:00:00Z;fr1;Auxerre – Marseille;1;0,3492;3,566;moyenne;3,77;-0,0541;;;
+Toutes les valeurs, modèle seul;2026-11-29T14:00:00Z;it1;Sassuolo – Naples;−2,5 buts;0,4461;2,4;moyenne;2,331;0,0296;;;
+Toutes les valeurs, modèle seul;2026-11-29T14:05:00Z;en1;Brighton – Newcastle;2;0,2111;5,321;moyenne;5,576;-0,0457;;;
+Toutes les valeurs, modèle seul;2026-11-29T14:05:00Z;en1;Crystal Palace – Hull;2;0,2841;3,829;moyenne;3,724;0,0282;;;
+Toutes les valeurs, modèle seul;2026-11-29T14:05:00Z;en1;Sunderland – Tottenham;1;0,3761;4,003;moyenne;3,993;0,0025;;;
+Toutes les valeurs, modèle seul;2026-11-29T14:05:00Z;en1;Sunderland – Tottenham;−2,5 buts;0,5761;1,84;moyenne;1,835;0,0027;;;
 Toutes les valeurs, modèle seul;2026-11-29T15:15:00Z;es1;La Corogne – Barcelone;1;0,1274;10,939;moyenne;;;;;
 Toutes les valeurs, modèle seul;2026-11-29T15:15:00Z;es1;La Corogne – Barcelone;N;0,1782;7,119;moyenne;;;;;
 Toutes les valeurs, modèle seul;2026-11-29T15:15:00Z;es1;La Corogne – Barcelone;−2,5 buts;0,3442;3,863;moyenne;;;;;
@@ -136,8 +136,8 @@ Toutes les valeurs, proba finale;2026-11-28T19:45:00Z;fr1;PSG – Lorient;−2,5
 Toutes les valeurs, proba finale;2026-11-28T20:00:00Z;es1;Real Madrid – Alavés;2;0,0725;17,585;moyenne;15,364;0,1446;1-2;gagné;16,585
 Toutes les valeurs, proba finale;2026-11-28T20:00:00Z;es1;Real Madrid – Alavés;N;0,1311;9,042;moyenne;8,799;0,0276;1-2;perdu;-1
 Toutes les valeurs, proba finale;2026-11-29T12:00:00Z;en1;Everton – Liverpool;1;0,2413;4,426;moyenne;4,496;-0,0156;;;
-Toutes les valeurs, proba finale;2026-11-29T14:00:00Z;fr1;Auxerre – Marseille;1;0,3068;3,566;moyenne;;;;;
-Toutes les valeurs, proba finale;2026-11-29T14:05:00Z;en1;Sunderland – Tottenham;1;0,3065;4,003;moyenne;;;;;
+Toutes les valeurs, proba finale;2026-11-29T14:00:00Z;fr1;Auxerre – Marseille;1;0,3068;3,566;moyenne;3,77;-0,0541;;;
+Toutes les valeurs, proba finale;2026-11-29T14:05:00Z;en1;Sunderland – Tottenham;1;0,3065;4,003;moyenne;3,993;0,0025;;;
 Toutes les valeurs, proba finale;2026-11-29T15:15:00Z;es1;La Corogne – Barcelone;1;0,1069;10,939;moyenne;;;;;
 Toutes les valeurs, proba finale;2026-11-29T15:15:00Z;es1;La Corogne – Barcelone;N;0,1555;7,119;moyenne;;;;;
 Toutes les valeurs, proba finale;2026-11-29T15:15:00Z;es1;La Corogne – Barcelone;−2,5 buts;0,2938;3,863;moyenne;;;;;
