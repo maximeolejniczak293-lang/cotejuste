@@ -10,7 +10,7 @@ Combiné du jour;2026-11-20T19:45:00Z;mix;Troyes – Le Havre + Strasbourg – B
 Combiné du jour;2026-11-21T19:45:00Z;mix;Lille – Lyon + Strasbourg – Brest;−2,5 buts + +2,5 buts;0,3749;2,9721;moyenne;3,2141;-0,0753;"0-1 ; 0-1";perdu;-1
 Combiné du jour;2026-11-22T15:15:00Z;mix;Racing Santander – Real Sociedad + Marseille – Le Mans + Getafe – Atlético Madrid;+2,5 buts + +2,5 buts + −2,5 buts;0,3079;3,5977;moyenne;3,5709;0,0075;"3-2 ; 2-3 ; 0-3";perdu;-1
 Combiné du jour;2026-11-27T20:00:00Z;mix;Nottingham Forest – Chelsea + Levante – Racing Santander;+2,5 buts + +2,5 buts;0,4034;2,5623;moyenne;2,6245;-0,0237;"3-2 ; 1-3";gagné;1,5623
-Combiné du jour;2026-11-29T14:00:00Z;mix;Auxerre – Marseille + Toulouse – Rennes;+2,5 buts + +2,5 buts;0,3741;2,6862;moyenne;;;;;
+Combiné du jour;2026-11-29T14:00:00Z;mix;Auxerre – Marseille + Toulouse – Rennes;+2,5 buts + +2,5 buts;0,3741;2,6862;moyenne;2,6587;0,0103;;;
 Grosse cote;2026-11-20T20:00:00Z;es1;Athletic Bilbao – Espanyol;2;0,1714;6,717;moyenne;;;0-1;gagné;5,717
 Grosse cote;2026-11-21T20:00:00Z;es1;Real Madrid – Celta Vigo;N;0,1564;7,689;moyenne;7,968;-0,035;2-1;perdu;-1
 Grosse cote;2026-11-22T14:00:00Z;en1;Hull – Brighton;1;0,1853;6,349;moyenne;6,535;-0,0285;2-0;gagné;5,349
@@ -96,9 +96,9 @@ Toutes les valeurs, modèle seul;2026-11-29T14:05:00Z;en1;Sunderland – Tottenh
 Toutes les valeurs, modèle seul;2026-11-29T15:15:00Z;es1;La Corogne – Barcelone;1;0,1274;10,939;moyenne;10,438;0,048;;;
 Toutes les valeurs, modèle seul;2026-11-29T15:15:00Z;es1;La Corogne – Barcelone;N;0,1782;7,119;moyenne;6,836;0,0414;;;
 Toutes les valeurs, modèle seul;2026-11-29T15:15:00Z;es1;La Corogne – Barcelone;−2,5 buts;0,3442;3,863;moyenne;3,617;0,068;;;
-Toutes les valeurs, modèle seul;2026-11-29T16:15:00Z;fr1;Toulouse – Rennes;+2,5 buts;0,6676;1,649;moyenne;;;;;
-Toutes les valeurs, modèle seul;2026-11-29T16:15:00Z;fr1;Toulouse – Rennes;1;0,4829;2,271;moyenne;;;;;
-Toutes les valeurs, modèle seul;2026-11-29T16:30:00Z;en1;Arsenal – Man City;−2,5 buts;0,5032;2,216;moyenne;;;;;
+Toutes les valeurs, modèle seul;2026-11-29T16:15:00Z;fr1;Toulouse – Rennes;+2,5 buts;0,6676;1,649;moyenne;1,576;0,0463;;;
+Toutes les valeurs, modèle seul;2026-11-29T16:15:00Z;fr1;Toulouse – Rennes;1;0,4829;2,271;moyenne;2,258;0,0058;;;
+Toutes les valeurs, modèle seul;2026-11-29T16:30:00Z;en1;Arsenal – Man City;−2,5 buts;0,5032;2,216;moyenne;2,237;-0,0094;;;
 Toutes les valeurs, modèle seul;2026-11-29T17:00:00Z;it1;AS Rome – Monza;2;0,1311;12,711;moyenne;;;;;
 Toutes les valeurs, modèle seul;2026-11-29T17:00:00Z;it1;AS Rome – Monza;N;0,1574;7,399;moyenne;;;;;
 Toutes les valeurs, proba finale;2026-11-20T19:45:00Z;fr1;Troyes – Le Havre;−2,5 buts;0,5826;1,929;moyenne;1,906;0,0121;3-1;perdu;-1
