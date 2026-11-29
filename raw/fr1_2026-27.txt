@@ -1,3 +1,8 @@
+2026-11-28 | 12 | PSG | 2 | 0 | Lorient
+2026-11-28 | 12 | Nice | 4 | 1 | Troyes
+2026-11-28 | 12 | Le Mans | 2 | 1 | Lille
+2026-11-28 | 12 | Le Havre | 1 | 3 | Strasbourg
+2026-11-28 | 12 | Angers | 2 | 5 | Lens
 2026-11-27 | 12 | Brest | 1 | 0 | Paris FC
 2026-11-22 | 11 | Paris FC | 4 | 0 | Angers
 2026-11-22 | 11 | Marseille | 2 | 3 | Le Mans

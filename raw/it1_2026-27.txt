@@ -1,3 +1,6 @@
+2026-11-28 | 13 | Torino | 1 | 2 | Lazio
+2026-11-28 | 13 | Inter | 4 | 0 | Genoa
+2026-11-28 | 13 | Frosinone | 3 | 0 | Parme
 2026-11-27 | 13 | Venise | 0 | 0 | Bologne
 2026-11-23 | 12 | Monza | 3 | 0 | Fiorentina
 2026-11-22 | 12 | Juventus | 4 | 0 | Venise
