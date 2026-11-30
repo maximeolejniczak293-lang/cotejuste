@@ -1,3 +1,7 @@
+2026-11-29 | 14 | Valence | 1 | 1 | Osasuna
+2026-11-29 | 14 | Real Sociedad | 2 | 4 | Séville
+2026-11-29 | 14 | La Corogne | 1 | 5 | Barcelone
+2026-11-29 | 14 | Celta Vigo | 1 | 2 | Villarreal
 2026-11-28 | 14 | Real Madrid | 1 | 2 | Alavés
 2026-11-28 | 14 | Málaga | 3 | 4 | Athletic Bilbao
 2026-11-28 | 14 | Elche | 2 | 3 | Atlético Madrid

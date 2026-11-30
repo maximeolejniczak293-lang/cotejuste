@@ -1,3 +1,7 @@
+2026-11-29 | 13 | Udinese | 1 | 0 | Fiorentina
+2026-11-29 | 13 | Sassuolo | 0 | 0 | Naples
+2026-11-29 | 13 | Côme | 3 | 0 | Juventus
+2026-11-29 | 13 | AS Rome | 4 | 0 | Monza
 2026-11-28 | 13 | Torino | 1 | 2 | Lazio
 2026-11-28 | 13 | Inter | 4 | 0 | Genoa
 2026-11-28 | 13 | Frosinone | 3 | 0 | Parme
