@@ -1,3 +1,4 @@
+2026-12-01 | 13 | Coventry | 2 | 0 | Ipswich
 2026-11-29 | 12 | Sunderland | 0 | 2 | Tottenham
 2026-11-29 | 12 | Fulham | 1 | 2 | Bournemouth
 2026-11-29 | 12 | Everton | 1 | 1 | Liverpool
