@@ -1,3 +1,5 @@
+2026-12-02 | 23 | Real Sociedad | 0 | 4 | Real Madrid
+2026-12-02 | 23 | Barcelone | 2 | 1 | Atlético Madrid
 2026-11-30 | 14 | Espanyol | 0 | 0 | Getafe
 2026-11-29 | 14 | Valence | 1 | 1 | Osasuna
 2026-11-29 | 14 | Real Sociedad | 2 | 4 | Séville
