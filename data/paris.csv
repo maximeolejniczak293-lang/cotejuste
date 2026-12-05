@@ -21,7 +21,8 @@ Grosse cote;2026-11-22T14:00:00Z;en1;Hull – Brighton;1;0,1853;6,349;moyenne;6,
 Grosse cote;2026-11-28T20:00:00Z;es1;Real Madrid – Alavés;2;0,0725;17,585;moyenne;15,364;0,1446;1-2;gagné;16,585
 Grosse cote;2026-11-29T17:00:00Z;it1;AS Rome – Monza;2;0,1029;12,711;moyenne;;;4-0;perdu;-1
 Grosse cote;2026-12-02T19:30:00Z;en1;Liverpool – Sunderland;2;0,1283;9,25;moyenne;;;2-1;perdu;-1
-Grosse cote;2026-12-04T19:45:00Z;fr1;Toulouse – PSG;1;0,1966;5,871;moyenne;;;;;
+Grosse cote;2026-12-04T19:45:00Z;fr1;Toulouse – PSG;1;0,1966;5,871;moyenne;;;0-2;perdu;-1
+Grosse cote;2026-12-05T15:00:00Z;en1;Bournemouth – Hull;2;0,1551;7,58;moyenne;;;;;
 Toutes les valeurs, modèle seul;2026-11-20T19:45:00Z;fr1;Troyes – Le Havre;2;0,3377;3,266;moyenne;3,204;0,0194;3-1;perdu;-1
 Toutes les valeurs, modèle seul;2026-11-20T19:45:00Z;fr1;Troyes – Le Havre;N;0,3205;3,448;moyenne;3,397;0,015;3-1;perdu;-1
 Toutes les valeurs, modèle seul;2026-11-20T19:45:00Z;fr1;Troyes – Le Havre;−2,5 buts;0,6695;1,929;moyenne;1,906;0,0121;3-1;perdu;-1
@@ -123,10 +124,10 @@ Toutes les valeurs, modèle seul;2026-12-02T19:30:00Z;en1;Man City – Leeds;2;0
 Toutes les valeurs, modèle seul;2026-12-03T20:00:00Z;en1;Tottenham – Fulham;2;0,2707;4,636;moyenne;;;1-1;perdu;-1
 Toutes les valeurs, modèle seul;2026-12-03T20:00:00Z;en1;Tottenham – Fulham;N;0,2908;3,704;moyenne;;;1-1;gagné;2,704
 Toutes les valeurs, modèle seul;2026-12-03T20:00:00Z;en1;Tottenham – Fulham;−2,5 buts;0,5617;1,93;moyenne;;;1-1;gagné;0,93
-Toutes les valeurs, modèle seul;2026-12-04T19:45:00Z;it1;Bologne – AS Rome;1;0,2475;4,706;moyenne;;;;;
-Toutes les valeurs, modèle seul;2026-12-04T19:45:00Z;fr1;Toulouse – PSG;1;0,2325;6,167;moyenne;;;;;
-Toutes les valeurs, modèle seul;2026-12-04T19:45:00Z;fr1;Toulouse – PSG;N;0,2307;4,963;moyenne;;;;;
-Toutes les valeurs, modèle seul;2026-12-04T19:45:00Z;fr1;Toulouse – PSG;−2,5 buts;0,4102;2,854;moyenne;;;;;
+Toutes les valeurs, modèle seul;2026-12-04T19:45:00Z;it1;Bologne – AS Rome;1;0,2475;4,706;moyenne;;;1-0;gagné;3,706
+Toutes les valeurs, modèle seul;2026-12-04T19:45:00Z;fr1;Toulouse – PSG;1;0,2325;6,167;moyenne;;;0-2;perdu;-1
+Toutes les valeurs, modèle seul;2026-12-04T19:45:00Z;fr1;Toulouse – PSG;N;0,2307;4,963;moyenne;;;0-2;perdu;-1
+Toutes les valeurs, modèle seul;2026-12-04T19:45:00Z;fr1;Toulouse – PSG;−2,5 buts;0,4102;2,854;moyenne;;;0-2;gagné;1,854
 Toutes les valeurs, modèle seul;2026-12-05T12:30:00Z;en1;Chelsea – Liverpool;1;0,3264;3,237;moyenne;;;;;
 Toutes les valeurs, modèle seul;2026-12-05T14:00:00Z;it1;Monza – Côme;1;0,1924;7,216;moyenne;;;;;
 Toutes les valeurs, modèle seul;2026-12-05T14:00:00Z;it1;Monza – Côme;−2,5 buts;0,4186;2,56;moyenne;;;;;
@@ -200,9 +201,9 @@ Toutes les valeurs, proba finale;2026-12-02T19:30:00Z;en1;Hull – Nottingham Fo
 Toutes les valeurs, proba finale;2026-12-02T19:30:00Z;en1;Liverpool – Sunderland;2;0,1253;9,889;moyenne;;;2-1;perdu;-1
 Toutes les valeurs, proba finale;2026-12-02T19:30:00Z;en1;Liverpool – Sunderland;N;0,1946;5,568;moyenne;;;2-1;perdu;-1
 Toutes les valeurs, proba finale;2026-12-03T20:00:00Z;en1;Tottenham – Fulham;2;0,2378;4,636;moyenne;;;1-1;perdu;-1
-Toutes les valeurs, proba finale;2026-12-04T19:45:00Z;it1;Bologne – AS Rome;1;0,2248;4,706;moyenne;;;;;
-Toutes les valeurs, proba finale;2026-12-04T19:45:00Z;fr1;Toulouse – PSG;1;0,193;6,167;moyenne;;;;;
-Toutes les valeurs, proba finale;2026-12-04T19:45:00Z;fr1;Toulouse – PSG;−2,5 buts;0,3702;2,854;moyenne;;;;;
+Toutes les valeurs, proba finale;2026-12-04T19:45:00Z;it1;Bologne – AS Rome;1;0,2248;4,706;moyenne;;;1-0;gagné;3,706
+Toutes les valeurs, proba finale;2026-12-04T19:45:00Z;fr1;Toulouse – PSG;1;0,193;6,167;moyenne;;;0-2;perdu;-1
+Toutes les valeurs, proba finale;2026-12-04T19:45:00Z;fr1;Toulouse – PSG;−2,5 buts;0,3702;2,854;moyenne;;;0-2;gagné;1,854
 Toutes les valeurs, proba finale;2026-12-05T14:00:00Z;it1;Monza – Côme;1;0,1615;7,216;moyenne;;;;;
 Toutes les valeurs, proba finale;2026-12-05T15:00:00Z;en1;Bournemouth – Hull;2;0,1551;7,58;moyenne;;;;;
 Toutes les valeurs, proba finale;2026-12-05T15:00:00Z;en1;Bournemouth – Hull;N;0,2219;4,921;moyenne;;;;;
