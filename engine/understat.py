@@ -112,11 +112,35 @@ FD_CODE = {"fr1": "F1", "en1": "E0", "es1": "SP1", "it1": "I1"}
 FD_TAG = "football-data.co.uk"
 
 
+_FD_ROWS: dict = {}  # CSV déjà téléchargés pendant ce lancement (résultats puis xG : un seul téléchargement)
+
+
+def _fd_rows(league, year):
+    """Lignes du CSV football-data.co.uk de la saison (une ligne par match joué)."""
+    if (league, year) not in _FD_ROWS:
+        season = f"{year % 100:02d}{(year + 1) % 100:02d}"
+        text = _get(f"https://www.football-data.co.uk/mmz4281/{season}/{FD_CODE[league]}.csv").lstrip("﻿")
+        _FD_ROWS[(league, year)] = list(csv.DictReader(text.splitlines()))
+    return _FD_ROWS[(league, year)]
+
+
+def fd_results(league, year=None):
+    """Scores de la saison chez football-data.co.uk, noms tels quels : [{date, home, away, hg, ag}].
+    Source de secours des résultats quand API-Football et openfootball ne les ont pas."""
+    out = []
+    for r in _fd_rows(league, year or CURRENT_YEAR):
+        if not r.get("HomeTeam") or not r.get("FTHG", "").strip() or not r.get("FTAG", "").strip():
+            continue
+        d, m, y = r["Date"].split("/")
+        y = ("20" + y) if len(y) == 2 else y
+        out.append(dict(date=f"{y}-{m}-{d}", home=r["HomeTeam"], away=r["AwayTeam"],
+                        hg=int(r["FTHG"]), ag=int(r["FTAG"])))
+    return out
+
+
 def _from_footballdata(league, year):
     """xG de la saison en cours chez football-data.co.uk (CSV, une ligne par match joué), au format Understat."""
-    season = f"{year % 100:02d}{(year + 1) % 100:02d}"
-    text = _get(f"https://www.football-data.co.uk/mmz4281/{season}/{FD_CODE[league]}.csv").lstrip("﻿")
-    rows = list(csv.DictReader(text.splitlines()))
+    rows = _fd_rows(league, year)
     if not rows or "HxG" not in rows[0]:
         raise Unavailable("pas de colonnes xG")
     matches = []

@@ -71,11 +71,15 @@ Jour sans match : 3 requêtes. Le matin, le script garde 4 requêtes par match d
 
 ## Résultats manquants
 
-À chaque mise à jour complète, `update.py` cherche les matchs déjà joués sans résultat dans `raw/`. Il compare deux sources : les matchs vus par l'API, dont le coup d'envoi date de plus de 3 h, et le calendrier openfootball (matchs datés d'avant-hier ou plus tôt). Il tente ensuite de les récupérer avec l'API (hier et aujourd'hui), puis avec openfootball. S'il en manque encore :
-- un avertissement s'affiche dans GitHub Actions ;
+À chaque mise à jour complète, `update.py` cherche les matchs déjà joués sans résultat dans `raw/`. Il compare deux sources : les matchs vus par l'API, dont le coup d'envoi date de plus de 3 h, et le calendrier openfootball (matchs datés d'avant-hier ou plus tôt). Il tente ensuite de les récupérer avec l'API (hier et aujourd'hui), puis avec openfootball, puis avec football-data.co.uk (le même fichier que pour les xG, mis à jour en général deux fois par semaine). S'il en manque encore :
+- un avertissement par championnat s'affiche dans GitHub Actions ;
 - un bandeau « X résultats manquants » apparaît sur le site, avec la liste des matchs au survol.
 
 Pour le corriger, ajoute le score à la main en haut de `raw/<ligue>_2026-27.txt`. Si le match a été reporté, ajoute-le à `REPORTES` dans `raw/live_snapshot.py`.
+
+### Accès API-Football refusé
+
+Si l'API refuse l'accès au compte (compte suspendu, clé invalide), la mise à jour n'envoie plus aucune requête pour le reste du lancement. Le site est quand même mis à jour avec les dernières données connues, et les résultats sont rattrapés par openfootball et football-data.co.uk. Un seul message d'erreur s'affiche, et le lancement du matin finit en rouge (tâche « alerte ») pour que GitHub envoie un e-mail. Les lancements des compositions, toutes les 20 min, restent verts. Ce qui manque tant que l'accès n'est pas rétabli : les cotes (la moitié des probabilités affichées), les compositions et les nouveaux matchs à moins de 48 h.
 
 ## Combinés
 

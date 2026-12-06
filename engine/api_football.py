@@ -48,6 +48,10 @@ class QuotaReached(ApiError):
     pass
 
 
+class AccessDenied(ApiError):
+    """Compte suspendu ou clé refusée : inutile d'insister pendant ce lancement."""
+
+
 def utcnow() -> datetime:
     return datetime.now(timezone.utc)
 
@@ -126,11 +130,14 @@ class Client:
         self.notes: list[str] = []
         self._key = None
         self._last = 0.0
+        self.blocked: str | None = None  # message de l'API si elle refuse l'accès au compte
 
     # ---- bas niveau
     def _http(self, endpoint: str, params: dict, counts: bool = True) -> dict:
         if self.offline:
             raise ApiError("mode hors ligne")
+        if self.blocked:  # accès déjà refusé dans ce lancement : on n'envoie plus rien
+            raise AccessDenied(self.blocked)
         if counts:
             if self.budget is not None and self.made >= self.budget:
                 raise QuotaReached(f"budget de ce lancement atteint ({self.budget} requêtes)")
@@ -151,6 +158,9 @@ class Client:
                 body = json.loads(r.read().decode("utf-8"))
                 headers = r.headers
         except urllib.error.HTTPError as e:
+            if e.code in (401, 403):
+                self.blocked = f"erreur HTTP {e.code} (clé refusée)"
+                raise AccessDenied(self.blocked) from None
             raise ApiError(f"/{endpoint} : erreur HTTP {e.code}") from None
         except urllib.error.URLError as e:
             raise ApiError(f"/{endpoint} : problème réseau ({e.reason})") from None
@@ -164,6 +174,9 @@ class Client:
                 pass
         errors = body.get("errors")
         if errors:
+            if isinstance(errors, dict) and ("access" in errors or "token" in errors):
+                self.blocked = str(errors.get("access") or errors.get("token"))  # compte suspendu, clé invalide…
+                raise AccessDenied(self.blocked)
             raise ApiError(f"/{endpoint} : {errors}")
         return body
 
@@ -174,7 +187,8 @@ class Client:
         try:
             r = self._http("status", {}, counts=False)["response"]
         except ApiError as e:
-            self.notes.append(f"/status indisponible ({e})")
+            if not self.blocked:
+                self.notes.append(f"/status indisponible ({e})")
             return None
         used, limit = r["requests"]["current"], r["requests"]["limit_day"]
         self.quota.sync(used)
@@ -205,7 +219,8 @@ class Client:
             data = fetch()
         except ApiError as e:
             if hit:  # on garde l'ancienne version plutôt que rien
-                self.notes.append(f"{name} : ancienne version conservée ({e})")
+                if not self.blocked:  # accès refusé : signalé une seule fois, à la fin du lancement
+                    self.notes.append(f"{name} : ancienne version conservée ({e})")
                 return hit["data"]
             raise
         _write_json(CACHE / f"{name}.json",

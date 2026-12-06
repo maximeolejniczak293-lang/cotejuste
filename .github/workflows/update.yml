@@ -20,6 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       changed: ${{ steps.full.outputs.changed == 'true' || steps.lineups.outputs.changed == 'true' }}
+      api_blocked: ${{ steps.full.outputs.api_blocked }}
     env:
       API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
       MODE: ${{ github.event.schedule == '*/20 10-19 * * *' && 'lineups' || 'full' }}
@@ -100,3 +101,15 @@ jobs:
       - name: Publier sur GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  # Accès API-Football refusé (compte suspendu, clé invalide) : le lancement du matin finit en rouge pour que
+  # GitHub envoie un e-mail. Le site a quand même été mis à jour avec ce qui était disponible.
+  alerte:
+    needs: [update, deploy]
+    if: always() && needs.update.outputs.api_blocked == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Accès API-Football refusé
+        run: |
+          echo "::error::API-Football refuse l'accès au compte : voir https://dashboard.api-football.com. Le site tourne sur les dernières données connues."
+          exit 1

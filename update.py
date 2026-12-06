@@ -44,6 +44,12 @@ def warn(msg):
     print(("::warning::" if IN_ACTIONS else "  ! ") + msg, flush=True)
 
 
+def api_warn(client, msg):
+    """Avertissement d'un appel API raté, sauf si l'accès au compte est refusé (signalé une seule fois à la fin)."""
+    if not client.blocked:
+        warn(msg)
+
+
 def set_output(name, value):
     path = os.environ.get("GITHUB_OUTPUT")
     if path:
@@ -128,8 +134,9 @@ def store_results():
 
 
 def catch_up(client):
-    """Rattrapage des résultats manquants : API (hier et aujourd'hui, 2 requêtes au plus), puis openfootball.
-    Renvoie la liste de ce qui manque encore (avertissement GitHub pour chacun)."""
+    """Rattrapage des résultats manquants : API (hier et aujourd'hui, 2 requêtes au plus), puis openfootball,
+    puis football-data.co.uk (aucune requête API-Football).
+    Renvoie la liste de ce qui manque encore (un avertissement GitHub par championnat)."""
     import data
     today = af.utcnow().date()
     window = {(today - timedelta(days=1)).isoformat(), today.isoformat()}
@@ -142,7 +149,7 @@ def catch_up(client):
         try:  # redemandé seulement si la copie en cache a plus de 30 min et n'est pas définitive
             client.fixtures_on(day, max_age=1800)
         except af.ApiError as e:
-            warn(f"rattrapage {day} : {e}")
+            api_warn(client, f"rattrapage {day} : {e}")
     for lg, new in store_results().items():
         for m in new:
             log(f"   + {lg} {m['date']} {m['home']} {m['hg']}-{m['ag']} {m['away']} (API)")
@@ -152,13 +159,48 @@ def catch_up(client):
         for m in data.add_results(lg, rows):
             log(f"   + {lg} {m['date']} {m['home']} {m['hg']}-{m['ag']} {m['away']} (openfootball)")
     still = [m for lg in af.LEAGUE_IDS for m in data.find_missing(lg)]
+    if still and not client.offline:
+        catch_up_footballdata(sorted({m["league"] for m in still}))
+        still = [m for lg in af.LEAGUE_IDS for m in data.find_missing(lg)]
+    by_league = {}
     for m in still:
-        warn(f"résultat manquant : {m['league']} {m['date']} {m['home']} - {m['away']} "
-             f"(ni l'API ni openfootball ne l'ont : à ajouter à la main dans raw/{m['league']}_2026-27.txt "
-             f"ou dans REPORTES de raw/live_snapshot.py si le match a été reporté)")
+        by_league.setdefault(m["league"], []).append(m)
+    for lg, ms in by_league.items():  # un seul avertissement par championnat (GitHub n'en affiche que 10 par étape)
+        warn(f"{lg} : {len(ms)} résultat(s) manquant(s) : "
+             + ", ".join(f"{m['date']} {m['home']} - {m['away']}" for m in ms)
+             + ". Ni l'API, ni openfootball, ni football-data.co.uk ne les ont encore : ils seront repris "
+             f"automatiquement dès qu'une source les publie (match reporté : l'ajouter dans REPORTES de raw/live_snapshot.py)")
     if not still:
         log("   tout est rattrapé")
     return still
+
+
+def catch_up_footballdata(leagues):
+    """Scores manquants pris chez football-data.co.uk (1 téléchargement par championnat concerné)."""
+    import data
+    import understat
+    for lg in leagues:
+        try:
+            got = understat.fd_results(lg)
+        except Exception as e:  # noqa: BLE001 - une source de secours ne doit jamais casser la mise à jour
+            log(f"   football-data.co.uk indisponible pour {lg} ({e})")
+            continue
+        scores, unknown = {}, set()
+        for r in got:
+            try:
+                scores[(canon(lg, r["home"]), canon(lg, r["away"]))] = r
+            except KeyError:
+                for n in (r["home"], r["away"]):
+                    try:
+                        canon(lg, n)
+                    except KeyError:
+                        unknown.add(n)
+        if unknown:
+            warn(f"{lg} : noms football-data.co.uk inconnus (à ajouter dans names.py) : " + ", ".join(sorted(unknown)))
+        rows = [dict(date=m["date"], round=m["round"], home=m["home"], away=m["away"], hg=r["hg"], ag=r["ag"])
+                for m in data.find_missing(lg) if (r := scores.get((m["home"], m["away"])))]
+        for m in data.add_results(lg, rows):
+            log(f"   + {lg} {m['date']} {m['home']} {m['hg']}-{m['ag']} {m['away']} (football-data.co.uk)")
 
 
 def verify_all():
@@ -188,7 +230,7 @@ def full_update(client):
             fixtures += got
             log(f"   {d} : {len(got)} match(s) Ligue 1 / Premier League / LaLiga")
         except af.ApiError as e:
-            warn(f"{d} : {e}")
+            api_warn(client, f"{d} : {e}")
 
     log("2) Résultats ajoutés aux fichiers raw/")
     added = store_results()
@@ -257,7 +299,7 @@ def full_update(client):
         except af.QuotaReached as e:
             warn(str(e)); skipped += 1
         except af.ApiError as e:
-            warn(f"{kind} {f['home']}-{f['away']} : {e}")
+            api_warn(client, f"{kind} {f['home']}-{f['away']} : {e}")
     if skipped:
         log(f"   {skipped} appel(s) reporté(s) pour garder {reserve} requêtes aux compositions (ou budget atteint)")
 
@@ -267,7 +309,7 @@ def full_update(client):
             try:
                 client.lineups(f)
             except af.ApiError as e:
-                warn(f"compositions {f['home']}-{f['away']} : {e}")
+                api_warn(client, f"compositions {f['home']}-{f['away']} : {e}")
 
     live = dict(generated=now.isoformat(timespec="seconds"), mode="complet", window=days,
                 quota=dict(used=client.quota.used, limit=client.quota.limit),
@@ -310,6 +352,9 @@ def lineups_update(client, check_only):
         f["closing_tried"] = True
         try:
             client.closing_odds(f)
+        except af.AccessDenied:
+            f["closing_tried"] = False  # on réessaiera quand l'accès sera rétabli
+            break
         except af.ApiError as e:
             warn(f"cotes de clôture {f['home']}-{f['away']} : {e}")
             continue
@@ -320,6 +365,9 @@ def lineups_update(client, check_only):
         f["lineup_tries"] = f.get("lineup_tries", 0) + 1
         try:
             client.lineups(f)
+        except af.AccessDenied:
+            f["lineup_tries"] -= 1  # tentative non comptée : l'API n'a pas répondu sur le fond
+            break
         except af.ApiError as e:
             warn(f"compositions {f['home']}-{f['away']} : {e}")
             continue
@@ -370,6 +418,12 @@ def main():
         log("Rien de nouveau : site inchangé.")
     for n in client.notes:
         warn(n)
+    if client.blocked:
+        print(("::error::" if IN_ACTIONS else "  !! ") +
+              f"API-Football refuse l'accès au compte ({client.blocked}). Résultats, calendrier, cotes et compositions "
+              "ne sont plus mis à jour par l'API : le site tourne sur les dernières données connues, les résultats "
+              "sont rattrapés par openfootball et football-data.co.uk. Voir https://dashboard.api-football.com", flush=True)
+        set_output("api_blocked", "true")
     log(f"\nBilan : {client.made} requête(s) envoyée(s), {client.from_cache} réponse(s) lue(s) dans le cache, "
         f"compteur du jour {client.quota.used}/{client.quota.limit}.")
 
