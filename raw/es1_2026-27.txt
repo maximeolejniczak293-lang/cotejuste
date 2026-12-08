@@ -1,3 +1,12 @@
+2026-12-06 | 15 | Séville | 6 | 1 | Málaga
+2026-12-06 | 15 | Osasuna | 2 | 0 | Elche
+2026-12-06 | 15 | Getafe | 0 | 3 | Valence
+2026-12-06 | 15 | Atlético Madrid | 5 | 6 | Betis
+2026-12-06 | 15 | Athletic Bilbao | 1 | 1 | Real Madrid
+2026-12-05 | 15 | Villarreal | 3 | 1 | Real Sociedad
+2026-12-05 | 15 | Rayo Vallecano | 2 | 1 | Levante
+2026-12-05 | 15 | Racing Santander | 1 | 2 | La Corogne
+2026-12-05 | 15 | Barcelone | 4 | 1 | Celta Vigo
 2026-12-04 | 15 | Alavés | 2 | 2 | Espanyol
 2026-12-02 | 23 | Real Sociedad | 0 | 4 | Real Madrid
 2026-12-02 | 23 | Barcelone | 2 | 1 | Atlético Madrid

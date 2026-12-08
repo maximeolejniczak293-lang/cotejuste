@@ -1,3 +1,11 @@
+2026-12-06 | 13 | Troyes | 1 | 2 | Lyon
+2026-12-06 | 13 | Rennes | 4 | 3 | Brest
+2026-12-06 | 13 | Marseille | 1 | 0 | Nice
+2026-12-05 | 13 | Strasbourg | 0 | 2 | Lorient
+2026-12-05 | 13 | Paris FC | 0 | 0 | Le Mans
+2026-12-05 | 13 | Monaco | 2 | 1 | Angers
+2026-12-05 | 13 | Lille | 1 | 1 | Auxerre
+2026-12-05 | 13 | Lens | 0 | 1 | Le Havre
 2026-12-04 | 13 | Toulouse | 0 | 2 | PSG
 2026-11-29 | 12 | Toulouse | 3 | 2 | Rennes
 2026-11-29 | 12 | Lyon | 1 | 3 | Monaco
