@@ -1,3 +1,13 @@
+2026-12-13 | 15 | Udinese | 2 | 3 | Frosinone
+2026-12-13 | 15 | Parme | 1 | 0 | Fiorentina
+2026-12-13 | 15 | Naples | 1 | 1 | AC Milan
+2026-12-13 | 15 | Lecce | 0 | 1 | Sassuolo
+2026-12-13 | 15 | Lazio | 2 | 1 | AS Rome
+2026-12-13 | 15 | Juventus | 1 | 2 | Monza
+2026-12-13 | 15 | Inter | 3 | 3 | Torino
+2026-12-13 | 15 | Côme | 2 | 1 | Bologne
+2026-12-13 | 15 | Cagliari | 0 | 0 | Venise
+2026-12-13 | 15 | Atalanta | 3 | 0 | Genoa
 2026-12-06 | 14 | Venise | 2 | 1 | Sassuolo
 2026-12-06 | 14 | Lazio | 2 | 2 | Atalanta
 2026-12-06 | 14 | Juventus | 4 | 0 | Udinese
