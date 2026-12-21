@@ -36,9 +36,9 @@
   "total": 380
  },
  "en1_2026-27": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-21",
   "complete": false,
-  "fetched": "2026-12-20T10:47:39+00:00",
+  "fetched": "2026-12-21T12:56:00+00:00",
   "last_match": "2026-12-14",
   "matches": 150,
   "source": "football-data.co.uk",
@@ -81,9 +81,9 @@
   "total": 380
  },
  "es1_2026-27": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-21",
   "complete": false,
-  "fetched": "2026-12-20T10:47:46+00:00",
+  "fetched": "2026-12-21T12:56:06+00:00",
   "last_match": "2026-12-14",
   "matches": 162,
   "source": "football-data.co.uk",
@@ -125,9 +125,9 @@
   "total": 306
  },
  "fr1_2026-27": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-21",
   "complete": false,
-  "fetched": "2026-12-20T10:47:33+00:00",
+  "fetched": "2026-12-21T12:56:00+00:00",
   "last_match": "2026-12-13",
   "matches": 126,
   "source": "football-data.co.uk",
@@ -169,9 +169,9 @@
   "total": 380
  },
  "it1_2026-27": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-21",
   "complete": false,
-  "fetched": "2026-12-20T10:47:52+00:00",
+  "fetched": "2026-12-21T12:56:12+00:00",
   "last_match": "2026-12-14",
   "matches": 150,
   "source": "football-data.co.uk",
