@@ -1,3 +1,13 @@
+2026-12-20 | 17 | Valence | 0 | 2 | Espanyol
+2026-12-20 | 17 | Séville | 4 | 0 | Racing Santander
+2026-12-20 | 17 | Rayo Vallecano | 3 | 2 | Málaga
+2026-12-20 | 17 | Osasuna | 1 | 3 | Villarreal
+2026-12-20 | 17 | La Corogne | 0 | 3 | Real Madrid
+2026-12-20 | 17 | Getafe | 1 | 0 | Levante
+2026-12-20 | 17 | Celta Vigo | 0 | 2 | Atlético Madrid
+2026-12-20 | 17 | Barcelone | 3 | 0 | Real Sociedad
+2026-12-20 | 17 | Athletic Bilbao | 2 | 1 | Betis
+2026-12-20 | 17 | Alavés | 2 | 0 | Elche
 2026-12-13 | 16 | Villarreal | 2 | 0 | Rayo Vallecano
 2026-12-13 | 16 | Real Sociedad | 2 | 0 | Getafe
 2026-12-13 | 16 | Real Madrid | 5 | 0 | Osasuna

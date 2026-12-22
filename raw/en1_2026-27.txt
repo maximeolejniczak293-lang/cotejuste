@@ -1,3 +1,13 @@
+2026-12-19 | 16 | Sunderland | 2 | 2 | Crystal Palace
+2026-12-19 | 16 | Nottingham Forest | 2 | 1 | Everton
+2026-12-19 | 16 | Man City | 2 | 1 | Hull
+2026-12-19 | 16 | Liverpool | 2 | 1 | Tottenham
+2026-12-19 | 16 | Leeds | 3 | 0 | Fulham
+2026-12-19 | 16 | Chelsea | 0 | 2 | Aston Villa
+2026-12-19 | 16 | Brighton | 4 | 0 | Ipswich
+2026-12-19 | 16 | Brentford | 1 | 4 | Newcastle
+2026-12-19 | 16 | Bournemouth | 1 | 1 | Coventry
+2026-12-19 | 16 | Arsenal | 3 | 2 | Man United
 2026-12-12 | 15 | Sunderland | 2 | 2 | Nottingham Forest
 2026-12-12 | 15 | Man City | 3 | 3 | Chelsea
 2026-12-12 | 15 | Liverpool | 0 | 0 | Leeds
