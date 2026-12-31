@@ -1,3 +1,6 @@
+2026-12-29 | 18 | Tottenham | 1 | 1 | Brighton
+2026-12-29 | 18 | Hull | 0 | 5 | Leeds
+2026-12-29 | 18 | Everton | 0 | 0 | Man City
 2026-12-27 | 17 | Man United | 2 | 0 | Nottingham Forest
 2026-12-27 | 17 | Crystal Palace | 1 | 1 | Arsenal
 2026-12-27 | 17 | Coventry | 1 | 3 | Chelsea
